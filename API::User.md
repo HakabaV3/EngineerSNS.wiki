@@ -34,6 +34,32 @@
 }
 ```
 
+## GET /user/me (Private)
+ログイン済みユーザーの取得
+
+### パラメータ
+
+トークン
+
+```
+X-token: aisdjfawuoawijefoiajg...aosjoia
+```
+
+### レスポンス
+```javascript
+{
+    "name": "Kikurage",
+    "description": "自己紹介文",
+    "postCount": 30,
+    "followingCount": 50,
+    "followedCount": 45,
+    "reviewCount": 10,
+    "reviewingCount": 10,
+    "reviewedCount": 10,
+    "icon": "http://~~~~"
+}
+```
+
 ## POST /user (Public)
 ユーザーの作成
 
@@ -139,7 +165,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 }
 ```
 
-## DELETE /user/:name
+## DELETE /user/:name (Private)
 ユーザー情報の削除
 
 ### パラメータ
