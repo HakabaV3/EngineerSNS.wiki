@@ -1,1 +1,175 @@
 # API::User
+
+## データ構造
+
+例
+
+```javascript
+{
+    "name": "Kikurage", //ID, 重複不可
+    "description": "自己紹介文",
+    "postCount": 30, //投稿数
+    "followingCount": 50, //Kikurageがフォローしている人数
+    "followedCount": 45, //Kikurageをフォローしている人数
+    "reviewCount": 10, //自分がレビューした回数
+    "reviewingCount": 10, //レビュー完了待ちの回数
+    "reviewedCount": 10, //レビューされた回数
+    "icon": "http://~~~~" //アイコン画像のURL
+}
+```
+
+## API
+
+### GET /user/:name (Public)
+ユーザーの取得
+
+####例
+`GET /user/kikurage`
+
+#####レスポンス
+```javascript
+{
+    "name": "Kikurage",
+    "description": "自己紹介文",
+    "postCount": 30,
+    "followingCount": 50,
+    "followedCount": 45,
+    "reviewCount": 10,
+    "reviewingCount": 10,
+    "reviewedCount": 10,
+    "icon": "http://~~~~"
+}
+```
+
+
+
+### POST /user (Public)
+ユーザーの作成
+
+####例
+`POST /user/kikurage`
+
+#####パラメータ
+```javascript
+{
+    "name": "kikruage",
+    "password": "password"
+}
+```
+
+#####レスポンス
+
+トークンと、作成されたユーザーのデータ
+
+```
+X-token: aisdjfawuoawijefoiajg...aosjoia
+```
+
+```javascript
+{
+    "name": "Kikurage",
+    "description": "",
+    "postCount": 0,
+    "followingCount": 0,
+    "followedCount": 0,
+    "reviewCount": 0,
+    "reviewingCount": 0,
+    "reviewedCount": 0,
+    "icon": "http://~~~~"
+}
+```
+
+### PATCH /user/:name (Private)
+ユーザー情報の更新
+
+#### パラメータ
+トークンと、変更したいパラメータ(description)。ただし,icon以外。
+
+```
+X-token: aisdjfawuoawijefoiajg...aosjoia
+```
+
+```javascript
+{
+    "description": "変更後の説明文"
+}
+```
+
+など
+
+#####レスポンス
+
+トークンと、更新後のユーザーのデータ
+
+```
+X-token: aisdjfawuoawijefoiajg...aosjoia
+```
+
+```javascript
+{
+    "name": "Kikurage",
+    "description": "変更後の説明文",
+    "postCount": 0,
+    "followingCount": 0,
+    "followedCount": 0,
+    "reviewCount": 0,
+    "reviewingCount": 0,
+    "reviewedCount": 0,
+    "icon": "http://~~~~"
+}
+```
+
+### PATCH /user/:name/icon (Private)
+
+アイコン画像の変更
+
+#### パラメータ
+
+トークンと、画像データ(バイナリそのまま)
+
+```
+X-token: aisdjfawuoawijefoiajg...aosjoia
+```
+
+#### レスポンス
+
+トークンと、更新後のユーザーのデータ
+
+```
+X-token: aisdjfawuoawijefoiajg...aosjoia
+```
+
+```javascript
+{
+    "name": "Kikurage",
+    "description": "変更後の説明文",
+    "postCount": 0,
+    "followingCount": 0,
+    "followedCount": 0,
+    "reviewCount": 0,
+    "reviewingCount": 0,
+    "reviewedCount": 0,
+    "icon": "http://~~~~"
+}
+```
+
+### DELETE /user/:name
+ユーザー情報の削除
+
+####パラメータ
+
+トークン
+
+```
+X-token: aisdjfawuoawijefoiajg...aosjoia
+```
+
+#### レスポンス
+
+成功メッセージ
+
+```javascript
+{
+    "success": "deleted successfully."
+}
+```
