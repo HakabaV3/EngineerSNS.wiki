@@ -2,14 +2,14 @@
 
 - [User](https://github.com/HakabaV3/EngineerSNS/wiki/API::User)
 
-|メソッド, URL|属性|説明|
-|---|---|---|
-|[GET /user/:name](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-username-public)|Public|ユーザーの取得|
-|[GET /user/me](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-userme-private)|**Private**|ログイン済みユーザーの取得|
-|[POST /user](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#post-user-public)|Public|ユーザーの作成|
-|[PATCH /user/:name](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#patch-username-private)|**Private**|ユーザー情報の変更|
-|[PATCH /user/:name/icon](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#patch-usernameicon-private)|**Private**|ユーザーアイコンの変更|
-|[DELETE /user/:name](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#delete-username-private)|**Private**|ユーザー情報の削除|
+|メソッド|URL|属性|説明|
+|---|---|---|---|
+|GET|[/user/:name](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-username-public)|Public|ユーザーの取得|
+|GET|[/user/me](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-userme-private)|**Private**|ログイン済みユーザーの取得|
+|POST|[/user](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#post-user-public)|Public|ユーザーの作成|
+|PATCH|[/user/:name](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#patch-username-private)|**Private**|ユーザー情報の変更|
+|PATCH|[/user/:name/icon](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#patch-usernameicon-private)|**Private**|ユーザーアイコンの変更|
+|DELETE|[/user/:name](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#delete-username-private)|**Private**|ユーザー情報の削除|
 
 - Post
 - File
