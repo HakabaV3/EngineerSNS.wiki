@@ -3,7 +3,7 @@
 - [User](https://github.com/HakabaV3/EngineerSNS/wiki/API::User)
 
 |メソッド, URL|属性|説明|
-|---|---|
+|---|---|---|
 |[GET /user/:name](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-username-public)|Public|ユーザーの取得|
 |[GET /user/me](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-userme-private)|**Private**|ログイン済みユーザーの取得|
 |[POST /user](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#post-user-public)|Public|ユーザーの作成|
