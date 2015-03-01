@@ -18,15 +18,10 @@
 }
 ```
 
-## API
-
-### GET /user/:name (Public)
+## GET /user/:name (Public)
 ユーザーの取得
 
-####例
-`GET /user/kikurage`
-
-#####レスポンス
+### レスポンス
 ```javascript
 {
     "name": "Kikurage",
@@ -41,15 +36,10 @@
 }
 ```
 
----
-
-### POST /user (Public)
+## POST /user (Public)
 ユーザーの作成
 
-####例
-`POST /user/kikurage`
-
-#####パラメータ
+### パラメータ
 ```javascript
 {
     "name": "kikruage",
@@ -57,7 +47,7 @@
 }
 ```
 
-#####レスポンス
+### レスポンス
 
 トークンと、作成されたユーザーのデータ
 
@@ -79,12 +69,10 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 }
 ```
 
----
-
-### PATCH /user/:name (Private)
+## PATCH /user/:name (Private)
 ユーザー情報の更新
 
-#### パラメータ
+### パラメータ
 トークンと、変更したいパラメータ(description)。ただし,icon以外。
 
 ```
@@ -97,9 +85,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 }
 ```
 
-など
-
-#####レスポンス
+### レスポンス
 
 トークンと、更新後のユーザーのデータ
 
@@ -121,13 +107,11 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 }
 ```
 
----
-
-### PATCH /user/:name/icon (Private)
+## PATCH /user/:name/icon (Private)
 
 アイコン画像の変更
 
-#### パラメータ
+### パラメータ
 
 トークンと、画像データ(バイナリそのまま)
 
@@ -135,7 +119,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ```
 
-#### レスポンス
+### レスポンス
 
 トークンと、更新後のユーザーのデータ
 
@@ -157,12 +141,10 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 }
 ```
 
----
-
-### DELETE /user/:name
+## DELETE /user/:name
 ユーザー情報の削除
 
-####パラメータ
+### パラメータ
 
 トークン
 
@@ -170,7 +152,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ```
 
-#### レスポンス
+### レスポンス
 
 成功メッセージ
 
