@@ -1,6 +1,6 @@
 エントリポイントは `/api/v1`
 
-- [User](https://github.com/HakabaV3/EngineerSNS/wiki/API::User)
+## [User](https://github.com/HakabaV3/EngineerSNS/wiki/API::User)
 
 |メソッド|URL|属性|説明|
 |---|---|---|---|
@@ -11,10 +11,16 @@
 |PATCH|[/user/:name/icon](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#patch-usernameicon-private)|**Private**|ユーザーアイコンの変更|
 |DELETE|[/user/:name](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#delete-username-private)|**Private**|ユーザー情報の削除|
 
-- Post
-- File
-- Comment
-- Following
-- Favorite
-- ReviewRequest
-- PullRequest
+## Post
+
+## File
+
+## Comment
+
+## Following
+
+## Favorite
+
+## ReviewRequest
+
+## PullRequest
