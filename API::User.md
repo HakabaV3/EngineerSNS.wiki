@@ -133,7 +133,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 ## PATCH /user/:name/icon (Private)
 
-アイコン画像の変更
+ユーザーアイコンの変更
 
 ### パラメータ
 
