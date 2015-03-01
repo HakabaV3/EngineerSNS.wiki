@@ -41,7 +41,7 @@
 }
 ```
 
-
+---
 
 ### POST /user (Public)
 ユーザーの作成
@@ -78,6 +78,8 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
     "icon": "http://~~~~"
 }
 ```
+
+---
 
 ### PATCH /user/:name (Private)
 ユーザー情報の更新
@@ -119,6 +121,8 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 }
 ```
 
+---
+
 ### PATCH /user/:name/icon (Private)
 
 アイコン画像の変更
@@ -152,6 +156,8 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
     "icon": "http://~~~~"
 }
 ```
+
+---
 
 ### DELETE /user/:name
 ユーザー情報の削除
