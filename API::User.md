@@ -41,8 +41,10 @@
 
 トークン
 
-```HTTP REQUEST HEADER
+```
+...
 X-token: aisdjfawuoawijefoiajg...aosjoia
+...
 ```
 
 ### レスポンス
@@ -75,7 +77,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークンと、作成されたユーザーのデータ
 
-```HTTP RESPONSE HEADER
+```
 ...
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ...
@@ -101,7 +103,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 ### パラメータ
 トークンと、変更したいパラメータ(description)。ただし,icon以外。
 
-```HTTP REQUEST HEADER
+```
 ...
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ...
@@ -117,7 +119,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークンと、更新後のユーザーのデータ
 
-```HTTP RESPONSE HEADER
+```
 ...
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ...
@@ -145,14 +147,18 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークンと、画像データ(バイナリそのまま)
 
-```HTTP REQUEST HEADER
+#### request header
+
+```
 ...
 Content-Type: image/jpeg
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ...
 ```
 
-```HTTP REQUEST BODY
+#### request body
+
+```
 4944 3304 0000 0000 0222 5458 5858 0000
 0012 0000 036d 616a 6f72 5f62 7261 6e64
 006d 7034 3200 5458 5858 0000 0011 0000
@@ -166,7 +172,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークンと、更新後のユーザーのデータ
 
-```HTTP RESPONSE HEADER
+```
 ...
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ...
@@ -193,7 +199,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークン
 
-```HTTP REQUEST HEADER
+```
 ...
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ...
