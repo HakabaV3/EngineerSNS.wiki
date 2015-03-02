@@ -21,7 +21,7 @@
 }
 ```
 
-## [GET] /user/:userName/project/:projectName/:path (Public)
+## `GET    /user/:userName/project/:projectName/:path`
 
 ### レスポンス
 
@@ -44,7 +44,7 @@
 }
 ```
 
-## [Post] /user/:userName/project/:projectName/:path (Private)
+## `Post    /user/:userName/project/:projectName/:path`
 
 ### パラメーター
 
@@ -88,7 +88,7 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
     }
 ```
 
-## [Put]  /user/:userName/project/:projectName/:path (Private)
+## `Put    /user/:userName/project/:projectName/:path`
 
 #### request header
 
@@ -130,7 +130,7 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
     }
 ```
 
-## [Delete] /user/:userName/project/:projectName/:path (Private)
+## `Delete    /user/:userName/project/:projectName/:path`
 
 例
 
