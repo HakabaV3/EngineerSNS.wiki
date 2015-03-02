@@ -41,7 +41,7 @@
 
 トークン
 
-```
+```HTTP REQUEST HEADER
 X-token: aisdjfawuoawijefoiajg...aosjoia
 ```
 
@@ -75,8 +75,10 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークンと、作成されたユーザーのデータ
 
-```
+```HTTP RESPONSE HEADER
+...
 X-token: aisdjfawuoawijefoiajg...aosjoia
+...
 ```
 
 ```javascript
@@ -99,8 +101,10 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 ### パラメータ
 トークンと、変更したいパラメータ(description)。ただし,icon以外。
 
-```
+```HTTP REQUEST HEADER
+...
 X-token: aisdjfawuoawijefoiajg...aosjoia
+...
 ```
 
 ```javascript
@@ -113,8 +117,10 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークンと、更新後のユーザーのデータ
 
-```
+```HTTP RESPONSE HEADER
+...
 X-token: aisdjfawuoawijefoiajg...aosjoia
+...
 ```
 
 ```javascript
@@ -139,16 +145,31 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークンと、画像データ(バイナリそのまま)
 
-```
+```HTTP REQUEST HEADER
+...
+Content-Type: image/jpeg
 X-token: aisdjfawuoawijefoiajg...aosjoia
+...
+```
+
+```HTTP REQUEST BODY
+4944 3304 0000 0000 0222 5458 5858 0000
+0012 0000 036d 616a 6f72 5f62 7261 6e64
+006d 7034 3200 5458 5858 0000 0011 0000
+036d 696e 6f72 5f76 6572 7369 6f6e 0030
+0054 5858 5800 0000 1c00 0003 636f 6d70
+6174 6962 6c65 5f62 7261 6e64 7300 6973
+....
 ```
 
 ### レスポンス
 
 トークンと、更新後のユーザーのデータ
 
-```
+```HTTP RESPONSE HEADER
+...
 X-token: aisdjfawuoawijefoiajg...aosjoia
+...
 ```
 
 ```javascript
@@ -172,8 +193,10 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 トークン
 
-```
+```HTTP REQUEST HEADER
+...
 X-token: aisdjfawuoawijefoiajg...aosjoia
+...
 ```
 
 ### レスポンス
