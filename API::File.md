@@ -21,7 +21,7 @@
 }
 ```
 
-## `GET    /user/:userName/project/:projectName/:path`
+##`GET    /user/:userName/project/:projectName/:path`
 
 ### レスポンス
 
