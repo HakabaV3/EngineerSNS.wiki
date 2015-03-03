@@ -7,7 +7,7 @@
 |name|type|description|
 |---|---|---|
 |id|string|ID。モデル全体でユニークである(例えば、UserとProjectとの間にも、IDは重複しない。)|
-|absoluteURI|string|モデルを指す絶対URI|
+|uri|string|モデルを指す絶対URI|
 
 - レスポンスは、`"success"` または `"error"` のプロパティ以下に結果を表すデータを持つ。
 
@@ -39,7 +39,12 @@
 ## Post
 
 ## File
-
+|メソッド|URL|属性|説明|
+|---|---|---|---|
+|GET|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-userme-private)|**Private**|ファイルの取得|
+|POST|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#post-user-public)|Public|ファイルの作成|
+|PATCH|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#patch-username-private)|**Private**|ファイルの置換|
+|DELETE|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#delete-username-private)|**Private**|ファイルの削除|
 ## Comment
 
 ## Following
