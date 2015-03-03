@@ -27,6 +27,8 @@
 
 ##`GET    /user/:userName/project/:projectName/:path`
 
+ファイル・フォルダの情報を取得する。
+
 ### レスポンス
 
 ```javascript
@@ -52,6 +54,7 @@
 ## `POST    /user/kikurage/project/my_project/js`
 
 ファイル・フォルダを作成する。
+
 bodyが空、またはzipのバイナリの場合,それらはフォルダとみなされる。
 
 ### パラメーター
@@ -103,6 +106,7 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
 ## `PUT    /user/:userName/project/:projectName/:path`
 
 ファイルを置き換える。
+
 フォルダが子要素を持っている場合、このAPIは使えない。
 ただし、forceオプションを指定することで、強制的にフォルダを置換することができる。
 
@@ -162,6 +166,7 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
 ## `DELETE    /user/:userName/project/:projectName/:path`
 
 ファイル・フォルダを削除する。
+
 フォルダが子要素を持っている場合、このAPIは使用できない。
 ただし、forceオプションを指定することで、強制的にフォルダを削除することができる。
 
