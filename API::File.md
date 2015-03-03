@@ -30,18 +30,21 @@
 ### レスポンス
 
 ```javascript
+
 {
-    "id": 34568...221,
-    "absoluteURI": "/user/kikurage/project/my_project/js",
-    "owner": "kikurage",
-    "name": "js",
-    "type": "folder",
-    "path": "/js",
-    "commentCount": 5,
-    "resourceURL": "http://~~~~~",
-    "children ": {
-        "index.js",
-        "custom.js"
+    "success": {
+        "id": 34568...221,
+        "absoluteURI": "/user/kikurage/project/my_project/js",
+        "owner": "kikurage",
+        "name": "js",
+        "type": "folder",
+        "path": "/js",
+        "commentCount": 5,
+        "resourceURL": "http://~~~~~",
+        "children ": {
+            "index.js",
+            "custom.js"
+        }
     }
 }
 ```
@@ -81,17 +84,19 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
 
 ```javascript
 {
-    "id": 34568...221,
-    "absoluteURI": "/user/kikurage/project/my_prject/js",
-    "owner": "kikurage",
-    "name": "js",
-    "type": "folder",
-    "path": "/js",
-    "commentCount": 5,
-    "resourceURL ": "http://~~~~~",
-    "children ": {
-        "index.js",
-        "custom.js"
+    "success": {
+        "id": 34568...221,
+        "absoluteURI": "/user/kikurage/project/my_prject/js",
+        "owner": "kikurage",
+        "name": "js",
+        "type": "folder",
+        "path": "/js",
+        "commentCount": 5,
+        "resourceURL ": "http://~~~~~",
+        "children ": {
+            "index.js",
+            "custom.js"
+        }
     }
 ```
 
@@ -137,18 +142,21 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
 
 ```javascript
 {
-    "id": 34568...221,
-    "absoluteURI": "/user/kikurage/project/my_project/js",
-    "owner": "kikurage",
-    "name": "js",
-    "type": "folder",
-    "path": "/js",
-    "commentCount": 5,
-    "resourceURL": "http://~~~~~",
-    "children ": {
-        "index.js",
-        "custom.js"
+    "success": {
+        "id": 34568...221,
+        "absoluteURI": "/user/kikurage/project/my_project/js",
+        "owner": "kikurage",
+        "name": "js",
+        "type": "folder",
+        "path": "/js",
+        "commentCount": 5,
+        "resourceURL": "http://~~~~~",
+        "children ": {
+            "index.js",
+            "custom.js"
+        }
     }
+}
 ```
 
 ## `DELETE    /user/:userName/project/:projectName/:path`
