@@ -4,9 +4,9 @@
 
 ```javascript
 {
-    "id": 34568...221,
-    "absoluteURI": "/user/kikurage/project/my_project/js",
-    "owner": "kikurage",
+    "id": "34568...221",
+    "absoluteURI": "/user/Kikurage/project/My%2fProject/js",
+    "owner": "Kikurage",
     "name": "js",
     "type": "folder",
     "path": "/js",
@@ -35,9 +35,9 @@
 
 {
     "success": {
-        "id": 34568...221,
-        "absoluteURI": "/user/kikurage/project/my_project/js",
-        "owner": "kikurage",
+        "id": "34568...221",
+        "absoluteURI": "/user/Kikurage/project/My%2fProject/js",
+        "owner": "Kikurage",
         "name": "js",
         "type": "folder",
         "path": "/js",
@@ -94,9 +94,9 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
 ```javascript
 {
     "success": {
-        "id": 34568...221,
-        "absoluteURI": "/user/kikurage/project/my_prject/js",
-        "owner": "kikurage",
+        "id": "34568...221",
+        "absoluteURI": "/user/Kikurage/project/My%2fProject/js",
+        "owner": "Kikurage",
         "name": "js",
         "type": "folder",
         "path": "/js",
@@ -153,9 +153,9 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
 ```javascript
 {
     "success": {
-        "id": 34568...221,
-        "absoluteURI": "/user/kikurage/project/my_project/js",
-        "owner": "kikurage",
+        "id": "34568...221",
+        "absoluteURI": "/user/Kikurage/project/My%2fProject/js",
+        "owner": "Kikurage",
         "name": "js",
         "type": "folder",
         "path": "/js",
