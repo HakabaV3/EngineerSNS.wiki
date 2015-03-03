@@ -1,5 +1,28 @@
 エントリポイントは `/api/v1`
 
+## 基本設計
+
+- 各モデルデータは以下のプロパティを持つ
+|name|type|description|
+|id|string|ID。モデル全体でユニークである(例えば、UserとProjectとの間にも、IDは重複しない。)|
+|absoluteURI|string|モデルを指す絶対URI|
+
+- レスポンスは、`"success"` または `"error"` のプロパティ以下に結果を表すデータを持つ。
+
+```javascript
+{
+    "success": {
+        //結果
+    }
+}
+```
+
+```javascript
+{
+    "error": "This is error message!"
+}
+```
+
 ## [User](https://github.com/HakabaV3/EngineerSNS/wiki/API::User)
 
 |メソッド|URL|属性|説明|
