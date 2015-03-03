@@ -55,9 +55,15 @@
 
 ファイル・フォルダを作成する。
 
-bodyが空、またはzipのバイナリの場合,それらはフォルダとみなされる。
+パラメータで作成するオブジェクトの種類を指定する。
 
 ### パラメーター
+
+#### request parameter
+
+|name|type|description|
+|---|---|---|
+|type|"file" or "folder"|作成するオブジェクトの種類。デフォルトは `"file"`。|
 
 #### request header
 
