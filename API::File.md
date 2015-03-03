@@ -5,7 +5,7 @@
 ```javascript
 {
     "id": "34568...221",
-    "absoluteURI": "/user/Kikurage/project/My%2fProject/js",
+    "uri": "/user/Kikurage/project/My%2fProject/js",
     "owner": "Kikurage",
     "name": "js",
     "type": "folder",
@@ -36,7 +36,7 @@
 {
     "success": {
         "id": "34568...221",
-        "absoluteURI": "/user/Kikurage/project/My%2fProject/js",
+        "uri": "/user/Kikurage/project/My%2fProject/js",
         "owner": "Kikurage",
         "name": "js",
         "type": "folder",
@@ -95,7 +95,7 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
 {
     "success": {
         "id": "34568...221",
-        "absoluteURI": "/user/Kikurage/project/My%2fProject/js",
+        "uri": "/user/Kikurage/project/My%2fProject/js",
         "owner": "Kikurage",
         "name": "js",
         "type": "folder",
@@ -154,7 +154,7 @@ X-token: adhjnljfswthhk...dfjjnjjfawn
 {
     "success": {
         "id": "34568...221",
-        "absoluteURI": "/user/Kikurage/project/My%2fProject/js",
+        "uri": "/user/Kikurage/project/My%2fProject/js",
         "owner": "Kikurage",
         "name": "js",
         "type": "folder",
