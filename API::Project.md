@@ -3,7 +3,7 @@
 ```javascript
 {
   "id": "73929839...6438",
-  "uri": "/user/kikurage/project/my%2fproject",
+  "uri": "/user/Kikurage/project/My%2fProject",
   "owner": "Kikurage",
   "name": "My Project",
   "root": {
