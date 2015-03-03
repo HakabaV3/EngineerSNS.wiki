@@ -5,6 +5,7 @@
 ```javascript
 {
     "name": "Kikurage", //ID, 重複不可
+    "absoluteURI": "/user/kikurage",
     "description": "自己紹介文",
     "postCount": 30, //投稿数
     "followingCount": 50, //Kikurageがフォローしている人数
@@ -22,15 +23,17 @@
 ### レスポンス
 ```javascript
 {
-    "name": "Kikurage",
-    "description": "自己紹介文",
-    "postCount": 30,
-    "followingCount": 50,
-    "followedCount": 45,
-    "reviewCount": 10,
-    "reviewingCount": 10,
-    "reviewedCount": 10,
-    "icon": "http://~~~~"
+    "success": {
+        "name": "Kikurage",
+        "description": "自己紹介文",
+        "postCount": 30,
+        "followingCount": 50,
+        "followedCount": 45,
+        "reviewCount": 10,
+        "reviewingCount": 10,
+        "reviewedCount": 10,
+        "icon": "http://~~~~"
+    }
 }
 ```
 
@@ -50,15 +53,17 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 ### レスポンス
 ```javascript
 {
-    "name": "Kikurage",
-    "description": "自己紹介文",
-    "postCount": 30,
-    "followingCount": 50,
-    "followedCount": 45,
-    "reviewCount": 10,
-    "reviewingCount": 10,
-    "reviewedCount": 10,
-    "icon": "http://~~~~"
+    "success": {
+        "name": "Kikurage",
+        "description": "自己紹介文",
+        "postCount": 30,
+        "followingCount": 50,
+        "followedCount": 45,
+        "reviewCount": 10,
+        "reviewingCount": 10,
+        "reviewedCount": 10,
+        "icon": "http://~~~~"
+    }
 }
 ```
 
@@ -85,15 +90,17 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 ```javascript
 {
-    "name": "Kikurage",
-    "description": "",
-    "postCount": 0,
-    "followingCount": 0,
-    "followedCount": 0,
-    "reviewCount": 0,
-    "reviewingCount": 0,
-    "reviewedCount": 0,
-    "icon": "http://~~~~"
+    "success": {
+        "name": "Kikurage",
+        "description": "",
+        "postCount": 0,
+        "followingCount": 0,
+        "followedCount": 0,
+        "reviewCount": 0,
+        "reviewingCount": 0,
+        "reviewedCount": 0,
+        "icon": "http://~~~~"
+    }
 }
 ```
 
@@ -127,15 +134,17 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 ```javascript
 {
-    "name": "Kikurage",
-    "description": "変更後の説明文",
-    "postCount": 0,
-    "followingCount": 0,
-    "followedCount": 0,
-    "reviewCount": 0,
-    "reviewingCount": 0,
-    "reviewedCount": 0,
-    "icon": "http://~~~~"
+    "success": {
+        "name": "Kikurage",
+        "description": "変更後の説明文",
+        "postCount": 0,
+        "followingCount": 0,
+        "followedCount": 0,
+        "reviewCount": 0,
+        "reviewingCount": 0,
+        "reviewedCount": 0,
+        "icon": "http://~~~~"
+    }
 }
 ```
 
@@ -180,15 +189,17 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 
 ```javascript
 {
-    "name": "Kikurage",
-    "description": "変更後の説明文",
-    "postCount": 0,
-    "followingCount": 0,
-    "followedCount": 0,
-    "reviewCount": 0,
-    "reviewingCount": 0,
-    "reviewedCount": 0,
-    "icon": "http://~~~~"
+    "success": {
+        "name": "Kikurage",
+        "description": "変更後の説明文",
+        "postCount": 0,
+        "followingCount": 0,
+        "followedCount": 0,
+        "reviewCount": 0,
+        "reviewingCount": 0,
+        "reviewedCount": 0,
+        "icon": "http://~~~~"
+    }
 }
 ```
 
