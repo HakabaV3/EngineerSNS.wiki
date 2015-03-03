@@ -5,7 +5,7 @@
 ```javascript
 {
     "id": "0981905821...109581", 
-    "absoluteURI": "/user/Kikurage",
+    "uri": "/user/Kikurage",
     "name": "Kikurage", //重複不可
     "description": "自己紹介文",
     "postCount": 30, //投稿数
@@ -26,7 +26,7 @@
 {
     "success": {
         "id": "0981905821...109581", 
-        "absoluteURI": "/user/Kikurage",
+        "uri": "/user/Kikurage",
         "name": "Kikurage",
         "description": "自己紹介文",
         "postCount": 30,
@@ -58,7 +58,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 {
     "success": {
         "id": "0981905821...109581", 
-        "absoluteURI": "/user/Kikurage",
+        "uri": "/user/Kikurage",
         "name": "Kikurage",
         "description": "自己紹介文",
         "postCount": 30,
@@ -97,7 +97,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 {
     "success": {
         "id": "0981905821...109581", 
-        "absoluteURI": "/user/Kikurage",
+        "uri": "/user/Kikurage",
         "name": "Kikurage",
         "description": "",
         "postCount": 0,
@@ -143,7 +143,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 {
     "success": {
         "id": "0981905821...109581", 
-        "absoluteURI": "/user/Kikurage",
+        "uri": "/user/Kikurage",
         "name": "Kikurage",
         "description": "変更後の説明文",
         "postCount": 0,
@@ -200,7 +200,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 {
     "success": {
         "id": "0981905821...109581", 
-        "absoluteURI": "/user/Kikurage",
+        "uri": "/user/Kikurage",
         "name": "Kikurage",
         "description": "変更後の説明文",
         "postCount": 0,
