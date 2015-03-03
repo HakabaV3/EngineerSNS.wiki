@@ -41,8 +41,8 @@
 ## File
 |メソッド|URL|属性|説明|
 |---|---|---|---|
-|GET|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-userme-private)|**Private**|ファイルの取得|
-|POST|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#post-user-public)|Public|ファイルの作成|
+|GET|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#get-userme-private)|Public|ファイルの取得|
+|POST|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#post-user-public)|**Private**|ファイルの作成|
 |PATCH|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#patch-username-private)|**Private**|ファイルの置換|
 |DELETE|[/user/:userName/project/:projectName/:path](https://github.com/HakabaV3/EngineerSNS/wiki/API::User#delete-username-private)|**Private**|ファイルの削除|
 ## Comment
