@@ -3,7 +3,9 @@
 ## 基本設計
 
 - 各モデルデータは以下のプロパティを持つ
+
 |name|type|description|
+|---|---|---|
 |id|string|ID。モデル全体でユニークである(例えば、UserとProjectとの間にも、IDは重複しない。)|
 |absoluteURI|string|モデルを指す絶対URI|
 
