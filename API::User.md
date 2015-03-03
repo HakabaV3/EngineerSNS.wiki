@@ -4,8 +4,9 @@
 
 ```javascript
 {
-    "name": "Kikurage", //ID, 重複不可
-    "absoluteURI": "/user/kikurage",
+    "id": "0981905821...109581", 
+    "absoluteURI": "/user/Kikurage",
+    "name": "Kikurage", //重複不可
     "description": "自己紹介文",
     "postCount": 30, //投稿数
     "followingCount": 50, //Kikurageがフォローしている人数
@@ -24,6 +25,8 @@
 ```javascript
 {
     "success": {
+        "id": "0981905821...109581", 
+        "absoluteURI": "/user/Kikurage",
         "name": "Kikurage",
         "description": "自己紹介文",
         "postCount": 30,
@@ -54,6 +57,8 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 ```javascript
 {
     "success": {
+        "id": "0981905821...109581", 
+        "absoluteURI": "/user/Kikurage",
         "name": "Kikurage",
         "description": "自己紹介文",
         "postCount": 30,
@@ -73,7 +78,7 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 ### パラメータ
 ```javascript
 {
-    "name": "kikruage",
+    "name": "Kikruage",
     "password": "password"
 }
 ```
@@ -91,6 +96,8 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 ```javascript
 {
     "success": {
+        "id": "0981905821...109581", 
+        "absoluteURI": "/user/Kikurage",
         "name": "Kikurage",
         "description": "",
         "postCount": 0,
@@ -135,6 +142,8 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 ```javascript
 {
     "success": {
+        "id": "0981905821...109581", 
+        "absoluteURI": "/user/Kikurage",
         "name": "Kikurage",
         "description": "変更後の説明文",
         "postCount": 0,
@@ -190,6 +199,8 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 ```javascript
 {
     "success": {
+        "id": "0981905821...109581", 
+        "absoluteURI": "/user/Kikurage",
         "name": "Kikurage",
         "description": "変更後の説明文",
         "postCount": 0,
