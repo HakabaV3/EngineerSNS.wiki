@@ -52,7 +52,23 @@
 ```
 
 ### レスポンス
-作成されたユーザー
+```javascript
+{
+    "success": {
+        "id": "0981905821...109581", 
+        "uri": "/user/Kikurage",
+        "name": "Kikurage",
+        "description": "自己紹介文",
+        "postCount": 30,
+        "followingCount": 50,
+        "followedCount": 45,
+        "reviewCount": 10,
+        "reviewingCount": 10,
+        "reviewedCount": 10,
+        "icon": "http://~~~~"
+    }
+}
+```
 
 ## PATCH /user/:name (Private)
 ユーザー情報の更新
