@@ -69,11 +69,18 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 }
 ```
 
-## DELETE /auth (Public)
+## DELETE /auth (Private)
 サインアウト
 
 ### パラメータ
+
 トークン
+
+```
+...
+X-token: aisdjfawuoawijefoiajg...aosjoia
+...
+```
 
 ### レスポンス
 
