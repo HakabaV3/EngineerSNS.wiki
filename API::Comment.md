@@ -47,6 +47,11 @@
 
 
 
+## `GET    /comment/:commentId`
+
+コメントを取得する
+
+
 ## `PATCH  /comment/:commentId`
 
 コメントを編集する
