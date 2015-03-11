@@ -83,9 +83,19 @@ X-token: aisdjfawuoawijefoiajg...aosjoia
 }
 ```
 
+## POST /user/:userName/signin (Public)
+サインイン
+
+### パラメータ
+```javascript
+{
+    "password": "password"
+}
+```
+
 ### レスポンス
 
-トークンと、作成されたユーザーのデータ
+トークンとログインしたユーザー情報
 
 ```
 ...
